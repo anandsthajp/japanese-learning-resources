@@ -138,6 +138,7 @@
 - **[Todaii Easy News](https://easyjapanese.net/)** - JLPT-level sorted news with dictionary
 - **[Watanoc](https://watanoc.com/)** - Simple Japanese news articles
 - **[Tadoku Free Books](https://tadoku.org/japanese/free-books/)** - Graded readers for beginners
+- **[JLPT Read](https://jlptread.com/articles)** - JLPT N5–N1 graded Japanese stories with furigana toggle, audio narration, click-to-lookup dictionary, and free kanji/furigana tools
 
 ### Intermediate & Advanced
 - **[ッツreader](https://reader.ttsu.app)** - Online book reader with Yomitan support
