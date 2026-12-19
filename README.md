@@ -150,6 +150,7 @@
 - **[Yomitan](https://yomitan.wiki/)** - Pop-up dictionary browser extension
 - **[rikaikun](https://chrome.google.com/webstore/detail/rikaikun/jipdnfibhldikgcjhfnomkfpcebammhp)** - Chrome Japanese dictionary extension
 - **[Mokuro](https://github.com/kha-white/mokuro)** - OCR tool for reading manga digitally
+- **[Japan Konbini Tea Pocket Guide](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** - Free CC BY 4.0 phone lock-screen cheat sheet, printable pocket card PDF, and 13-bottle CSV/JSON reference for decoding real-world Japanese bottled tea kanji
 
 ---
 
